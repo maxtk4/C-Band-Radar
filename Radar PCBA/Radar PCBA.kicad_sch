@@ -2819,7 +2819,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 143.51) (xy 110.49 143.51)
+			(xy 90.17 143.51) (xy 115.57 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2866,6 +2866,16 @@
 			(type default)
 		)
 		(uuid "21dc55eb-7d2a-4d36-a743-c6529e0d69be")
+	)
+	(wire
+		(pts
+			(xy 257.81 83.82) (xy 275.59 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "220e1323-829b-4a8e-b72c-9f0c68548505")
 	)
 	(wire
 		(pts
@@ -3667,6 +3677,16 @@
 		)
 		(uuid "434785c9-3431-43bf-aabb-dd06062a3cab")
 	)
+	(label "ADC_SIGNAL"
+		(at 115.57 143.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "67a34844-b793-43f1-8e88-efc7c2d10d0d")
+	)
 	(label "ADC_SCLK"
 		(at 27.94 146.05 0)
 		(effects
@@ -3707,6 +3727,16 @@
 		)
 		(uuid "cacc02dc-0ad8-4835-8616-1eef2a613fb2")
 	)
+	(label "ADC_SIGNAL"
+		(at 275.59 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cfd32386-2748-4da0-ac5a-90d5a4822dcc")
+	)
 	(label "PG_3V3"
 		(at 167.64 163.83 180)
 		(effects
@@ -3716,16 +3746,6 @@
 			(justify right bottom)
 		)
 		(uuid "de3923dd-f128-4847-8324-5dfde6df61d2")
-	)
-	(label "ADC_IN"
-		(at 110.49 143.51 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e6f903df-5387-40f0-ace6-4e8e4481c1c3")
 	)
 	(label "VCO_SDO"
 		(at 124.46 151.13 0)
@@ -6776,8 +6796,8 @@
 		)
 	)
 	(sheet
-		(at 185.42 85.09)
-		(size 62.23 35.56)
+		(at 229.87 67.31)
+		(size 27.94 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -6792,7 +6812,7 @@
 		)
 		(uuid "26cf6d24-46a9-4e05-bf8c-c93b28c3957e")
 		(property "Sheetname" "Receive Chain"
-			(at 185.42 84.3784 0)
+			(at 229.87 66.5984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6803,7 +6823,7 @@
 			)
 		)
 		(property "Sheetfile" "RX.kicad_sch"
-			(at 185.42 121.2346 0)
+			(at 229.87 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6811,6 +6831,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "ADC_SIGNAL" output
+			(at 257.81 83.82 0)
+			(uuid "b7488a3b-56da-4749-afeb-2db552b7291f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LNA_SD" input
+			(at 229.87 83.82 180)
+			(uuid "2ee7b3e9-6128-4cef-8ce9-e9fbdd120314")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LO_IN" input
+			(at 229.87 69.85 180)
+			(uuid "13c81a16-719f-4c37-be77-b4f10a45d097")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_IN" input
+			(at 229.87 72.39 180)
+			(uuid "37d6e9cb-0b38-4dd7-bf04-6c258ef000dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -6822,8 +6882,8 @@
 		)
 	)
 	(sheet
-		(at 185.42 35.56)
-		(size 62.23 34.29)
+		(at 162.56 69.85)
+		(size 29.21 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -6838,7 +6898,7 @@
 		)
 		(uuid "b5f9ea37-f86a-45e7-850e-41cd05936b4f")
 		(property "Sheetname" "Transmit Chain"
-			(at 185.42 34.8484 0)
+			(at 162.56 69.1384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6849,7 +6909,7 @@
 			)
 		)
 		(property "Sheetfile" "TX.kicad_sch"
-			(at 185.42 70.4346 0)
+			(at 162.56 86.9446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6857,6 +6917,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "PA_DET" output
+			(at 162.56 74.93 180)
+			(uuid "dbc0a643-4f63-4fd0-9285-4bede6e9fb58")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PA_EN" input
+			(at 162.56 77.47 180)
+			(uuid "d79bf2bf-4e26-4dfd-b980-b723e0f44506")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_OUT" output
+			(at 191.77 74.93 0)
+			(uuid "bd54f3b1-5e72-448a-a687-d15e646912ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCO_SDO" output
+			(at 162.56 80.01 180)
+			(uuid "6992d4f7-6e26-4621-aed0-fa9d0f9a33f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
