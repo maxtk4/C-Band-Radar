@@ -168,7 +168,7 @@
 		(symbol "MDB-73H+_2_1"
 			(rectangle
 				(start 7.62 5.08)
-				(end 38.1 -59.69)
+				(end 24.13 -22.86)
 				(stroke
 					(width 0)
 					(type solid)
@@ -180,6 +180,7 @@
 			(pin no_connect line
 				(at 0 0 0)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -196,7 +197,7 @@
 				)
 			)
 			(pin power_out line
-				(at 0 -40.64 0)
+				(at 0 0 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -214,7 +215,7 @@
 				)
 			)
 			(pin power_out line
-				(at 0 -43.18 0)
+				(at 0 -2.54 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -234,6 +235,7 @@
 			(pin no_connect line
 				(at 0 -2.54 0)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -252,6 +254,7 @@
 			(pin no_connect line
 				(at 0 -5.08 0)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -270,6 +273,7 @@
 			(pin no_connect line
 				(at 0 -7.62 0)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -286,7 +290,7 @@
 				)
 			)
 			(pin power_out line
-				(at 0 -45.72 0)
+				(at 0 -5.08 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -304,7 +308,7 @@
 				)
 			)
 			(pin power_out line
-				(at 0 -48.26 0)
+				(at 0 -7.62 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -324,6 +328,7 @@
 			(pin no_connect line
 				(at 0 -10.16 0)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -342,6 +347,7 @@
 			(pin no_connect line
 				(at 0 -12.7 0)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -360,6 +366,7 @@
 			(pin no_connect line
 				(at 0 -15.24 0)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -378,6 +385,7 @@
 			(pin no_connect line
 				(at 0 -17.78 0)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -394,7 +402,7 @@
 				)
 			)
 			(pin power_out line
-				(at 0 -50.8 0)
+				(at 0 -10.16 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -412,7 +420,7 @@
 				)
 			)
 			(pin power_out line
-				(at 0 -53.34 0)
+				(at 0 -12.7 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -430,8 +438,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -20.32 0)
+				(at 31.75 -17.78 180)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -448,8 +457,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -22.86 0)
+				(at 31.75 -15.24 180)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -466,8 +476,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -25.4 0)
+				(at 31.75 -12.7 180)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -484,8 +495,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -27.94 0)
+				(at 31.75 -10.16 180)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -502,8 +514,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -30.48 0)
+				(at 31.75 -7.62 180)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -520,8 +533,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -33.02 0)
+				(at 31.75 -5.08 180)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -538,8 +552,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 0 -35.56 0)
+				(at 31.75 -2.54 180)
 				(length 7.62)
+				(hide yes)
 				(name "NC"
 					(effects
 						(font
@@ -556,7 +571,7 @@
 				)
 			)
 			(pin power_out line
-				(at 0 -55.88 0)
+				(at 0 -15.24 0)
 				(length 7.62)
 				(name "GND"
 					(effects
